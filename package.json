@@ -1,0 +1,10 @@
+{
+  "name": "bari-feed",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Builds the feed files for the Chirkut tab of the Bari family app",
+  "engines": { "node": ">=20" },
+  "scripts": { "build": "node src/build.mjs", "test": "node --test" },
+  "dependencies": { "fast-xml-parser": "5.12.2" }
+}

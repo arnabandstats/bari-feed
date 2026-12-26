@@ -1,0 +1,30 @@
+name: Build feed
+on:
+  schedule:
+    - cron: '23 */2 * * *'   # every 2 hours, away from the busy top of the hour
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write            # only to update the "feed" branch below
+concurrency:
+  group: feed
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm test
+      - run: npm run build
+      # The feed branch always holds one commit, so the repo never grows.
+      - name: Publish to the feed branch
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          git init -q -b feed
+          git add feed.json feed-kids.json dropped.json status.json
+          git -c user.name="bari-feed" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Feed $(date -u +%FT%H:%MZ)"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" feed
