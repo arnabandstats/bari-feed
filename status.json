@@ -1,0 +1,527 @@
+{
+ "generatedAt": "2027-01-02T06:52:44.845Z",
+ "working": 65,
+ "total": 65,
+ "sources": [
+  {
+   "id": "the-hindu",
+   "name": "The Hindu",
+   "ok": true,
+   "fetched": 60,
+   "inFeed": 25,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "scroll-in",
+   "name": "Scroll.in",
+   "ok": true,
+   "fetched": 100,
+   "inFeed": 25,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "hindustan-times",
+   "name": "Hindustan Times",
+   "ok": true,
+   "fetched": 100,
+   "inFeed": 25,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "bbc-india",
+   "name": "BBC News",
+   "ok": true,
+   "fetched": 29,
+   "inFeed": 8,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "guardian-india",
+   "name": "The Guardian",
+   "ok": true,
+   "fetched": 20,
+   "inFeed": 14,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "dutchnews",
+   "name": "DutchNews",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 10,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "nltimes",
+   "name": "NL Times",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 10,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "nos",
+   "name": "NOS",
+   "ok": true,
+   "fetched": 20,
+   "inFeed": 20,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "iamexpat",
+   "name": "IamExpat",
+   "ok": true,
+   "fetched": 240,
+   "inFeed": 17,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "guardian-nl",
+   "name": "The Guardian",
+   "ok": true,
+   "fetched": 20,
+   "inFeed": 1,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "bbc-europe",
+   "name": "BBC News",
+   "ok": true,
+   "fetched": 25,
+   "inFeed": 14,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "guardian-europe",
+   "name": "The Guardian",
+   "ok": true,
+   "fetched": 21,
+   "inFeed": 16,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "france24-europe",
+   "name": "France 24",
+   "ok": true,
+   "fetched": 30,
+   "inFeed": 25,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "dw-europe",
+   "name": "Deutsche Welle",
+   "ok": true,
+   "fetched": 20,
+   "inFeed": 11,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "euobserver",
+   "name": "EUobserver",
+   "ok": true,
+   "fetched": 20,
+   "inFeed": 20,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "npr-national",
+   "name": "NPR",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 10,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "pbs-newshour",
+   "name": "PBS NewsHour",
+   "ok": true,
+   "fetched": 20,
+   "inFeed": 20,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "bbc-us",
+   "name": "BBC News",
+   "ok": true,
+   "fetched": 23,
+   "inFeed": 17,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "guardian-us",
+   "name": "The Guardian",
+   "ok": true,
+   "fetched": 33,
+   "inFeed": 25,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "cbs-us",
+   "name": "CBS News",
+   "ok": true,
+   "fetched": 30,
+   "inFeed": 19,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "bbc-world",
+   "name": "BBC News",
+   "ok": true,
+   "fetched": 40,
+   "inFeed": 19,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "guardian-world",
+   "name": "The Guardian",
+   "ok": true,
+   "fetched": 45,
+   "inFeed": 25,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "al-jazeera",
+   "name": "Al Jazeera",
+   "ok": true,
+   "fetched": 25,
+   "inFeed": 14,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "dw-world",
+   "name": "Deutsche Welle",
+   "ok": true,
+   "fetched": 11,
+   "inFeed": 7,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "france24-world",
+   "name": "France 24",
+   "ok": true,
+   "fetched": 24,
+   "inFeed": 16,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "bbc-politics",
+   "name": "BBC News",
+   "ok": true,
+   "fetched": 62,
+   "inFeed": 19,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "npr-politics",
+   "name": "NPR",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 8,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "guardian-eu-politics",
+   "name": "The Guardian",
+   "ok": true,
+   "fetched": 20,
+   "inFeed": 6,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "conversation-politics",
+   "name": "The Conversation",
+   "ok": true,
+   "fetched": 25,
+   "inFeed": 1,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "nos-politiek",
+   "name": "NOS",
+   "ok": true,
+   "fetched": 20,
+   "inFeed": 1,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "ok": true,
+   "fetched": 5,
+   "inFeed": 5,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "nasa",
+   "name": "NASA",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 10,
+   "inKidsFeed": 9
+  },
+  {
+   "id": "guardian-science",
+   "name": "The Guardian",
+   "ok": true,
+   "fetched": 27,
+   "inFeed": 12,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "bbc-science",
+   "name": "BBC News",
+   "ok": true,
+   "fetched": 42,
+   "inFeed": 13,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "phys-org",
+   "name": "Phys.org",
+   "ok": true,
+   "fetched": 30,
+   "inFeed": 25,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "guardian-travel",
+   "name": "The Guardian",
+   "ok": true,
+   "fetched": 35,
+   "inFeed": 12,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "atlas-obscura",
+   "name": "Atlas Obscura",
+   "ok": true,
+   "fetched": 27,
+   "inFeed": 23,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "bbc-travel",
+   "name": "BBC Travel",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 10,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "smithsonian-travel",
+   "name": "Smithsonian Magazine",
+   "ok": true,
+   "fetched": 8,
+   "inFeed": 1,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "nyt-travel",
+   "name": "The New York Times",
+   "ok": true,
+   "fetched": 20,
+   "inFeed": 20,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "guardian-books",
+   "name": "The Guardian",
+   "ok": true,
+   "fetched": 26,
+   "inFeed": 7,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "npr-books",
+   "name": "NPR",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 10,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "lithub",
+   "name": "Literary Hub",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 10,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "marginalian",
+   "name": "The Marginalian",
+   "ok": true,
+   "fetched": 20,
+   "inFeed": 20,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "reactor",
+   "name": "Reactor",
+   "ok": true,
+   "fetched": 30,
+   "inFeed": 1,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "newsround",
+   "name": "BBC Newsround",
+   "ok": true,
+   "fetched": 81,
+   "inFeed": 21,
+   "inKidsFeed": 20
+  },
+  {
+   "id": "nasa-iotd",
+   "name": "NASA Image of the Day",
+   "ok": true,
+   "fetched": 60,
+   "inFeed": 18,
+   "inKidsFeed": 18
+  },
+  {
+   "id": "red-ted-art",
+   "name": "Red Ted Art",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 10,
+   "inKidsFeed": 10
+  },
+  {
+   "id": "gnn-animals",
+   "name": "Good News Network",
+   "ok": true,
+   "fetched": 50,
+   "inFeed": 12,
+   "inKidsFeed": 7
+  },
+  {
+   "id": "science-journal-kids",
+   "name": "Science Journal for Kids",
+   "ok": true,
+   "fetched": 12,
+   "inFeed": 3,
+   "inKidsFeed": 3
+  },
+  {
+   "id": "xkcd",
+   "name": "xkcd",
+   "ok": true,
+   "fetched": 4,
+   "inFeed": 3,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "wrong-hands",
+   "name": "Wrong Hands",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 1,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "savage-chickens",
+   "name": "Savage Chickens",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 0,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "newsthump",
+   "name": "NewsThump",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 10,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "speld",
+   "name": "De Speld",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 10,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "colossal",
+   "name": "Colossal",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 10,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "smithsonian",
+   "name": "Smithsonian Magazine",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 10,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "aeon",
+   "name": "Aeon",
+   "ok": true,
+   "fetched": 20,
+   "inFeed": 11,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "nasa-earth",
+   "name": "NASA Earth Observatory",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 8,
+   "inKidsFeed": 8
+  },
+  {
+   "id": "wikimedia-potd",
+   "name": "Wikimedia Commons",
+   "ok": true,
+   "fetched": 10,
+   "inFeed": 10,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "social-eu-commission",
+   "name": "European Commission",
+   "ok": true,
+   "fetched": 30,
+   "inFeed": 6,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "social-internet-archive",
+   "name": "Internet Archive",
+   "ok": true,
+   "fetched": 30,
+   "inFeed": 11,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "social-propublica",
+   "name": "ProPublica",
+   "ok": true,
+   "fetched": 30,
+   "inFeed": 9,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "social-esa",
+   "name": "ESA",
+   "ok": true,
+   "fetched": 30,
+   "inFeed": 1,
+   "inKidsFeed": 0
+  },
+  {
+   "id": "social-quanta",
+   "name": "Quanta Magazine",
+   "ok": true,
+   "fetched": 30,
+   "inFeed": 10,
+   "inKidsFeed": 0
+  }
+ ]
+}

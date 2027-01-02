@@ -1,0 +1,2259 @@
+{
+ "generatedAt": "2027-01-02T06:52:44.845Z",
+ "adult": {
+  "counts": {
+   "video": 100,
+   "source limit": 196,
+   "sexual": 1,
+   "too old": 743,
+   "duplicate": 55,
+   "gambling": 1,
+   "gore": 1,
+   "uncertain social post": 2
+  },
+  "items": [
+   {
+    "source": "the-hindu",
+    "title": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Two teenagers drown during New Year sea outing in Kollam",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "1.69 lakh commute on Kochi Metro, Water Metro, electric feeder buses on New Year",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Two held in Tirupattur for possession of ganja",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "NIA arrests key accused in Manipur ethnic violence from Odisha’s Angul",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Vellore Corporation demolishes encroachments at new bus terminus",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Telangana High Court sets norms for AI usage in administration",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Dog bite cases surge in Tamil Nadu; Salem district tops the list",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Opportunities to buy electricity at lower prices lost, says KSEB",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "22 streets in Perambur, Vyasarpadi to get a ₹42-cr. makeover in six months",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Civic body clears over 10 tonnes of waste in CBD after New Year celebrations",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Murugan criticises TVK-led government over governance issues, accuses it of wasting taxpayers’ money",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "New bus routes in Cyberabad promise services every 12 to 30 minutes",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Malkajgiri Police step up drive against child labour, trafficking",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Land transfer to Exhibition Society soon, say ministers at Numaish inauguration",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Hyderabad rings in 2027 with parties at every turn",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "24 Amrit Bharat train services will be introduced in next 12 months: Vaishnaw",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Telangana police recruitment board releases preliminary key for constable examination",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Lights, music and colour mark opening of ‘Visakha Utsav 2027’",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "History-sheeter murdered in Madurai",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Rahul Gandhi’s tough line on allies raises Ekla Chalo question but the party’s poll performance calls for caution",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Karnataka Lokayukta issues notice to former Bengaluru West City Corporation Joint Commissioner",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "State government sanctions establishment of four Regional Directorates of Medical Education across Tamil Nadu",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "‘Nadeyuva Doni’ premiere show in Hubballi on January 2",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Gurez avalanche toll touches 72; rescue operations stepped up",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Row over Trinamool Congress’ foundation day, rival factions observe celebration at different venues",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Three killed, two injured in road accidents following New Year celebrations in Bengaluru",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Liquor sales revenue rises nearly 10% on NYE compared to previous year in Karnataka",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Amit Shah launches ‘e-Samanvay’ portal to monitor States’ compliance with Centre’s directions",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "the-hindu",
+    "title": "Partnership scales up volunteer network for youth mental health",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Side quest: Searching for the tailor of my dreams, I discovered India’s textile culture",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Side quest: From reading picture books to writing one",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Side quest: A Bollywood film sent me to the kitchen",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "A reader compiled a list of Indian language books translated into English and published in 2026",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Side Quest: How I became the neighbourhood sheriff",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "‘Jhimma 3’ review: Fun under the Sri Lankan sun but a guilt trip too",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Side quest: How I ended up making press-on nails and teaching art",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Side quest: Glued to the life of birds with my new binoculars",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Side quest: In pursuit of a pull-up",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Side quest: A detour back home turned rewarding",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Side quest: When my hair bested the ‘curly girl’ experiment",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Sans AI: New font resists scraping by confounding crawlers",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Nepal plans overhaul of scheme to address monkey menace, but will it work?",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Maharashtra: Karjat village votes 295-0 against Torrent Power project",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Rush Hour: 31 killed in J&K avalanche, Congress questions delimitation panel’s impartiality & more",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "J&K: At least 31 killed in fresh avalanche in Gurez",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Delimitation Commission appointments inspire no confidence of impartiality, says Opposition",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "‘The earth has been spinning for a while’: Five new poems for the new year",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "In apparent swipe at India, President Muizzu accuses ‘neighbour’ of trying to control Maldives",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "As an old friend and a voice of the Global South, India owes Cuba more than concern",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "New Class 10 NCERT textbook includes Operation Sindoor, sovereignty, end of Maoist conflict",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Translation challenges: ‘The writer is not translating a poem, but preparing it for voice’",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Centre sets up Delimitation Commission with poll chief Gyanesh Kumar as member",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Backstory: When I ran into unexplained prejudice against the poor and disabled in Delhi",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "2$ for a teacher in Venezuela, $180 an hour for a US cardiologist: AI is reducing jobs to gig work",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "BJP cornered 72% of political donations last year, even as inflows fell by 60%",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "‘AI-generated paper’: UP teacher exam aspirants’ protest enters sixth day",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "The ‘private solution trap’ worsens public services for everyone, shows research",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Rush Hour: Starlink gets India licence, 45 lakh names removed from Jharkhand voter list and more",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Elon Musk’s Starlink gets licence to operate in India",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "‘Language and architecture / deliberate in a panel discussion’: Poems that confront deceit",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Midday meals served in schools fall by over 26% in four years, education ministry says",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Delhi High Court grants bail to lawyer who made objectionable remarks against CJI",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Bengal trucker’s killing: HC orders forensic examination of alleged discrepancies in post-mortem",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "NHRC withdraws from global human rights alliance amid scrutiny over independence",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "India recorded 3,221 free speech violations in 2026: Report",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "‘Who is a good Hindu in your film?’: Bengali movie ‘Kalponik’ awaits certificate for over 20 months",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "China sought to mend India ties but support for Pakistan during Op Sindoor hurt efforts: Pentagon",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "For children: Two young detectives must recover a priceless saree stolen from the Meenakshi Temple",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Maldivian presidential aide alleges India denied him entry",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Jharkhand SIR: 45 lakh names removed from final voter list, 10 lakh added",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "How self-absorbed Gen Z protestors beat Big Media in the communications game in 2026",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "A new book shows how recreational quizzing for children became aspirational for middle-class Indians",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "25 killed in avalanches, snowfall-related incidents in J&K, Ladakh",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "How Tabu’s Nimmi in Vishal Bhardwaj’s Maqbool’ subverts Lady Macbeth",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Why the custodial killing of a truck driver has sparked solidarity protests in Bengal",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "‘Do as we say’: US strikes on Cuba are driven by Trump’s new-age imperialism",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "How Sheikh Hasina is helping serve Modi’s domestic political agenda",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Sheikh Hasina entered India legally, wanted to return to Bangladesh ‘of her own free will’, says MEA",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Madhya Pradesh: 10 Bhopal Metro pillars to be rebuilt due to alignment errors at cost of Rs 14 crore",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Rush Hour: Dhaka ‘concerned’ about Delhi’s ‘facilitation’ of Hasina return, drought in TN and more",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Former CM Biren Singh appointed BJP’s Manipur poll panel chief",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "From a horror short fiction anthology: A feared creature becomes an unlikely protector",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Bangladesh signs agreement with Türkiye to buy six attack helicopters",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Bengal: BJP, trade union workers clash during strike over trucker’s death in police ‘gunfight’",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Bengal trucker’s killing: Calcutta HC stays its order disallowing a second post-mortem",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Sheikh Hasina trying to enter Bangladesh, India’s ‘facilitation’ matter of grave concern, says Dhaka",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Readers’ comments: Popular sentiment in favour of Narendra Modi despite ‘anti-India’ critics",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Tamil Nadu declares entire state drought-affected",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Indian killed in drone attack on ship off UAE coast",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "This book reveals a behind-the-scenes story of the ups and downs of the craft beer brand Bira",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Kerala: Opposition alleges ‘pressure’ from UDF government led to TDB chief K Jayakumar’s death",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Manipur: Seven Nagas killed in suspected militant attack in Kamjong",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Indian infrastructure is being built for the inauguration photo-op – not for the long term",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "18 UDAN airports have no scheduled flights, says Centre",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Backstory: When old politicians turned to me for Gen Z advice",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "US hopes to pull off a Venezuela in Cuba but the risks are higher",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "At least 12 killed as heavy snowfall triggers avalanches in J&K, Ladakh",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Crores of ageing automobiles on Indian roads, but vehicle scrapping is largely informal",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "HC stays order directing J&K to pay Rs 10 lakh compensation to man used as human shield by Army",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Rush Hour: US launches military strike on Cuba, Hasina fails to enter Bangladesh and more",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Delhi HC refuses to order Netflix to remove documentary on alleged conman Sukesh Chandrashekhar",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "‘God’s alchemy lies hidden in the seed’: The poetry of legendary scientist Shanti Swarup Bhatnagar",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "scroll-in",
+    "title": "Six injured in shooting at gurdwara in California",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Akhilesh Yadav takes dig at Congress, stresses winnability as rift over UP poll pact simmers",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "7 charred to death as truck collides with two cars on Andhra highway, CM Naidu condoles demise",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Rescue called off at illegal Meghalaya coal mine days after blast killed 13; five arrested",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Sikkim rolls out online permit system for tourists visiting protected areas; offline applications no longer accepted",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "No deal with SP yet, Congress calls for screening panel meet tomorrow, may pick candidates for UP elections",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Traffic violations may raise car, bike insurance premiums under Centre’s new draft rules",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Twin flowers, two camps: TMC marks foundation day amid bitter factional divide",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Driver held for issuing death threats to CM Suvendu Adhikari has Pakistan, Bangladesh links: Bengal police",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Delhi govt schools begin winter break; 238 teams to survey out-of-school children till January 15",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Quick-commerce delivery executive, taxi driver held over phone snatchings in Delhi; 9 cases solved",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Delhi cabinet approves retired SC judge-led panel for UCC implementation",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Kolkata couple found dead inside flat on New Year's eve, police suspect murder-suicide",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "'Baseless': India slams Pakistan over Sheikh Hasina allegation",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Delimitation panel begins work, asks Speakers to nominate MPs, MLAs",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "'Committed to Maldives ties': New Delhi plays down Muizzu's remarks after aide refused entry into India",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "PM Modi replies to Tarique Rahman's call for reset in ties: 'Shared aspirations for peace'",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Reeny Ajith appointed as RBI's executive director, to look after two departments",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Locals protest, seek urgent evacuation in Gurez as bad weather hits avalanche search ops; CM heckled",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Assam at top for second consecutive year in implementing new criminal laws: Himanta",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Vijayan accuses UDF government of promoting private sector, yielding to Centre",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Terms of Trade: Carnival ends, politics begins, political understanding is still missing",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "‘Social evil yet to be eradicated’: Delhi court as it awards 7-year jail to Air Force man in dowry death case",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Assam could become rare earth minerals hub in 5-10 years, says CM Himanta Biswa Sarma",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Sikkim rolls out online permit system for tourists visiting protected areas",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "13 killed, 1 missing in another avalanche-hit village in J-K's Gurez valley: Police",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Alliance works when it’s respectable, weak ones don’t last: Congress leader amid SP seat talks",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Pregnant woman, husband killed as SUV crashes into car, trailer in Rajasthan’s Nagaur, 5 injured",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Three killed as motorcycle collides head-on with ambulance in Assam’s Biswanath: Police",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Four engineering students killed as car hits motorcycle, rams tractor in Andhra Pradesh’s Nandyal: Police",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "858 illegal immigrants from Bangladesh apprehended in 2026: Himanta",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "New rules for WhatsApp, banking, farm loans; 10 changes in New Year 2027",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "J&K, Himachal Pradesh likely to receive heavy snowfall on January 3, temperature to rise in NCT Delhi: IMD",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Four killed, two injured as pickup truck collides with SUV in Rajasthan’s Jhunjhunu: Police",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Bangladesh PM Tarique Rahman calls for 'reset' in ties with India in New Year wish to PM Modi",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Bank of Maharashtra fraud: Woman allegedly used Telegram to share accounts with Chinese nationals",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "KTR's wife Shailima faces lookout notice in Telangana oocyte extraction racket",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Around 20 injured in bee attack along Pullumedu forest route to Sabarimala",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Flash floods kill 4, leave 13 missing in Indonesia’s Sulawesi; 8 bridges destroyed, village cut off",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Kumaoni folk singer, mother and sister-in-law killed as dumper rams car in Uttarakhand: Police",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Centre brings iron and steel sector under carbon credit trading scheme",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "'India's new generation believes in real over reel': BJP president Nitin Nabin extends New Year's greetings",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "No cancer, but advised eight chemotherapy doses: 14-year-old Gujarat boy's family seeks justice",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "‘Resolution for positive change’: Sharad Pawar’s New Year message amid realignment buzz",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Hyderabad man drowns at Melbourne beach, family seeks emergency visas for relatives",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "NFR introduces new timetable with 34 new train services, faster journeys",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "India, Pakistan exchange nuclear installation lists and details of prisoners in each other’s custody",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "J&K govt orders probe as video of avalanche-hit village residents asking for snow barriers surfaces",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Akhilesh Yadav promises ₹40,000 financial assistance to UP women in big poll pitch",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Bihar to introduce Vande Mataram textbooks for students from classes 3 to 12 to promote awareness",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "CPI(M) opposes hike in court fees, stamp duty; backs advocates' agitation",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Telangana government plans to restore ancient Hyderabad stepwells through HYDRAA",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Two men from Meerut die after car plunges into Ganga canal in Haridwar",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "SpiceJet says its revival crucial for India’s aviation sector amid delays in financial disclosures",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Ex-CM Biren Singh meets PM Modi days after getting Manipur BJP campaign chief role",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Centre fixes 2026 IAS seniority year for officers covered by Supreme Court rulings",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "5 juveniles accused in Pune's 2026 Katraj murder among 10 booked for attacking eyewitness",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "'Worried about Gurez': Omar Abdullah's old warning resurfaces after devastating avalanche",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "3 women techies killed after SUV overturns on Bengaluru-Tirupati highway",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Karnataka elephant death: Probe panel rules out tranquilliser overdose, identifies critical lapse",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "BJP leader falls to death from ninth floor of commercial building in Gujarat's Rajkot",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Andhra Guv, CM, Jagan extend New Year wishes to people",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "SDRF rescues 16 tourists stranded at Uttarakhand's Panchachuli base camp amid heavy snowfall",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Law Commission proposes 35 sentencing guidelines, National Sentencing Council for uniformity in court punishments",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "‘Year of milestones’: Naidu hails 2026 aviation growth, says 10 airport projects set for 2027",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Sharad Pawar admitted to Mumbai hospital, daughter Supriya Sule says ‘for a few follow-up tests’",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Three-kilometre trek, one phone call: Alert that brought Kashmir avalanche devastation to light",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Gurez avalanche: Army teams, Air Force choppers join rescue efforts; 30 bodies recovered, 26 missing",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "In semi-naked state, German couple perform ritual at Varanasi ghat, arrested",
+    "rule": "sexual",
+    "why": "word: naked"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Tamil Nadu CM Vijay seeks ₹8,000 cr as financial assistance from Centre for drought relief",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Seven who drained 90-year-old Gujarat man’s account of ₹5.9 crore arrested",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Pahalgam terror attack: Trial in absentia begins against Hafiz Saeed, other Pakistan-based handlers",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Delhi welcomes a chilly New Year's Day as Palam records 4.8°C; AQI remains ‘poor’",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Sensex, Nifty slip as Middle East worries push oil above $90",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "hindustan-times",
+    "title": "Days after avalanche, 7-year-old boy found alive in Jammu and Kashmir's Gurez",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "bbc-india",
+    "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-europe",
+    "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-europe",
+    "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-europe",
+    "title": "Ukrainians hope for respite ahead of new year ceasefire",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-europe",
+    "title": "A Ukrainian's double life as a stage director and air defence volunteer",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-europe",
+    "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-europe",
+    "title": "What Russia thinks of US strikes on Cuba",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "guardian-europe",
+    "title": "Gucci boss apologises after saying top customers ‘milked like cows’ – video",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "guardian-europe",
+    "title": "Italian police detonate several tonnes of illegal fireworks – video",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "france24-europe",
+    "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+    "rule": "duplicate",
+    "why": "same as one from france24-europe"
+   },
+   {
+    "source": "france24-europe",
+    "title": "Ukrainians welcome 48-hour New Year truce but fear what comes next",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "france24-europe",
+    "title": "Largest Russia-Ukraine POW swap since start of war enters final stage",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "france24-europe",
+    "title": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "france24-europe",
+    "title": "Russia and Ukraine set to swap 1,400 more POWs",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "bbc-us",
+    "title": "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-us",
+    "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-us",
+    "title": "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-us",
+    "title": "Watch: On the ground in Cuba after US strikes",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-us",
+    "title": "Car leaves path of destruction in Colorado craft store crash",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-us",
+    "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "guardian-us",
+    "title": "A look back on Trump's year in 2026 – video explainer",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "guardian-us",
+    "title": "How much worse can it get for Trump in 2027? | Politics Weekly America",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "guardian-us",
+    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "guardian-us",
+    "title": "Huge storm floods northern California – video",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "guardian-us",
+    "title": "A year of turmoil has damaged trust, and viewership, at 60 Minutes | Margaret Sullivan",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "guardian-us",
+    "title": "Making powerful people angry | Moira Donegan",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "guardian-us",
+    "title": "US sports in 2026 showcased on-field magic … and a creeping fear of the outside world",
+    "rule": "gambling",
+    "why": "word: betting"
+   },
+   {
+    "source": "guardian-us",
+    "title": "Trump’s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "cbs-us",
+    "title": "8 injured after truck explodes in New York City",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "cbs-us",
+    "title": "Storms continue to hammer California on New Year's Day amid life-threatening rainfall",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "cbs-us",
+    "title": "1/1: CBS Evening News",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "cbs-us",
+    "title": "Kids count down to a New Year's noon celebration with the same excitement, just early",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "cbs-us",
+    "title": "Millions of holiday returns flood shipping facilities as some retailers tighten policies",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "cbs-us",
+    "title": "Justice Department investigating former WilmerHale attorney for allegedly spying for China",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "cbs-us",
+    "title": "Days after U.S. strikes Havana, Cubans enter 2027 with trepidation",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "cbs-us",
+    "title": "Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "cbs-us",
+    "title": "One million people estimated to watch ball from Times Square: \"It's a dream\"",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "cbs-us",
+    "title": "California storms bring record rain and heavy snow on New Year's Eve",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "cbs-us",
+    "title": "12/31: CBS Evening News",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-world",
+    "title": "What we know about US and Israel's latest strikes on Iran",
+    "rule": "duplicate",
+    "why": "same as one from bbc-us"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "rule": "duplicate",
+    "why": "same as one from bbc-us"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "rule": "duplicate",
+    "why": "same as one from bbc-us"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+    "rule": "duplicate",
+    "why": "same as one from bbc-india"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Inside Havana shipyard targeted by US strikes",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-world",
+    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    "rule": "duplicate",
+    "why": "same as one from bbc-europe"
+   },
+   {
+    "source": "bbc-world",
+    "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-world",
+    "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "rule": "duplicate",
+    "why": "same as one from bbc-us"
+   },
+   {
+    "source": "bbc-world",
+    "title": "'The toughest year for Cubans' - BBC reports from Havana",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "rule": "duplicate",
+    "why": "same as one from bbc-europe"
+   },
+   {
+    "source": "bbc-world",
+    "title": "'This is no way to live': Cubans call for change after US strikes",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+    "rule": "duplicate",
+    "why": "same as one from bbc-europe"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+    "rule": "gore",
+    "why": "word: beheaded"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Watch: On the ground in Cuba after US strikes",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+    "rule": "duplicate",
+    "why": "same as one from bbc-us"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Car leaves path of destruction in Colorado craft store crash",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+    "rule": "duplicate",
+    "why": "same as one from bbc-europe"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-world",
+    "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "guardian-world",
+    "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+    "rule": "duplicate",
+    "why": "same as one from guardian-us"
+   },
+   {
+    "source": "guardian-world",
+    "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+    "rule": "duplicate",
+    "why": "same as one from guardian-us"
+   },
+   {
+    "source": "guardian-world",
+    "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+    "rule": "duplicate",
+    "why": "same as one from guardian-us"
+   },
+   {
+    "source": "guardian-world",
+    "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+    "rule": "duplicate",
+    "why": "same as one from guardian-us"
+   },
+   {
+    "source": "guardian-world",
+    "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+    "rule": "duplicate",
+    "why": "same as one from guardian-us"
+   },
+   {
+    "source": "guardian-world",
+    "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+    "rule": "duplicate",
+    "why": "same as one from guardian-us"
+   },
+   {
+    "source": "guardian-world",
+    "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+    "rule": "duplicate",
+    "why": "same as one from guardian-us"
+   },
+   {
+    "source": "guardian-world",
+    "title": "California starts new year drenched by powerful winter storm",
+    "rule": "duplicate",
+    "why": "same as one from guardian-us"
+   },
+   {
+    "source": "guardian-world",
+    "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+    "rule": "duplicate",
+    "why": "same as one from guardian-india"
+   },
+   {
+    "source": "guardian-world",
+    "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+    "rule": "duplicate",
+    "why": "same as one from guardian-europe"
+   },
+   {
+    "source": "guardian-world",
+    "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+    "rule": "duplicate",
+    "why": "same as one from guardian-europe"
+   },
+   {
+    "source": "guardian-world",
+    "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+    "rule": "duplicate",
+    "why": "same as one from guardian-europe"
+   },
+   {
+    "source": "guardian-world",
+    "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+    "rule": "duplicate",
+    "why": "same as one from guardian-europe"
+   },
+   {
+    "source": "guardian-world",
+    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+    "rule": "duplicate",
+    "why": "same as one from guardian-europe"
+   },
+   {
+    "source": "guardian-world",
+    "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+    "rule": "duplicate",
+    "why": "same as one from guardian-india"
+   },
+   {
+    "source": "guardian-world",
+    "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+    "rule": "duplicate",
+    "why": "same as one from guardian-india"
+   },
+   {
+    "source": "guardian-world",
+    "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+    "rule": "duplicate",
+    "why": "same as one from guardian-us"
+   },
+   {
+    "source": "guardian-world",
+    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "rule": "duplicate",
+    "why": "same as one from guardian-india"
+   },
+   {
+    "source": "guardian-world",
+    "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "guardian-world",
+    "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "al-jazeera",
+    "title": "Why did Trump attack Iran now?",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "al-jazeera",
+    "title": "Eyewitness captures moment US-Israel strike hits Iran",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "al-jazeera",
+    "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "al-jazeera",
+    "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "al-jazeera",
+    "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "al-jazeera",
+    "title": "California hit by flash floods on New Year’s Day",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "al-jazeera",
+    "title": "Explosions reported in Tel Aviv and Jerusalem",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "al-jazeera",
+    "title": "Trump says US and Israel have resumed strikes on Iran",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "al-jazeera",
+    "title": "Several injured after truck explodes in New York",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "al-jazeera",
+    "title": "New year storm hits California",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "al-jazeera",
+    "title": "French police investigate new year explosion that injured dozens",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "dw-world",
+    "title": "Murder of 9-year-old Roma girl shocks Hungary",
+    "rule": "duplicate",
+    "why": "same as one from dw-europe"
+   },
+   {
+    "source": "dw-world",
+    "title": "Europe's crucial elections: What to expect in 2027",
+    "rule": "duplicate",
+    "why": "same as one from dw-europe"
+   },
+   {
+    "source": "dw-world",
+    "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+    "rule": "duplicate",
+    "why": "same as one from dw-europe"
+   },
+   {
+    "source": "dw-world",
+    "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
+    "rule": "duplicate",
+    "why": "same as one from dw-europe"
+   },
+   {
+    "source": "france24-world",
+    "title": "US and Israel launch strikes on Iran",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "france24-world",
+    "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+    "rule": "duplicate",
+    "why": "same as one from france24-europe"
+   },
+   {
+    "source": "france24-world",
+    "title": "Russia, Ukraine accuse each other of ceasefire violations",
+    "rule": "duplicate",
+    "why": "same as one from france24-europe"
+   },
+   {
+    "source": "france24-world",
+    "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+    "rule": "duplicate",
+    "why": "same as one from france24-europe"
+   },
+   {
+    "source": "france24-world",
+    "title": "Six civilians killed in Ukraine truce",
+    "rule": "duplicate",
+    "why": "same as one from france24-europe"
+   },
+   {
+    "source": "france24-world",
+    "title": "Crans Montana: Swiss bar fire remembered one year on",
+    "rule": "duplicate",
+    "why": "same as one from france24-europe"
+   },
+   {
+    "source": "france24-world",
+    "title": "A geopolitical outlook for 2027",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "france24-world",
+    "title": "The world ushers in 2027 with fireworks and festivities",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-politics",
+    "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+    "rule": "duplicate",
+    "why": "same as one from bbc-world"
+   },
+   {
+    "source": "bbc-politics",
+    "title": "New UK-funded French task force to target small boat crossings from remote spots",
+    "rule": "duplicate",
+    "why": "same as one from bbc-europe"
+   },
+   {
+    "source": "bbc-politics",
+    "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+    "rule": "duplicate",
+    "why": "same as one from bbc-europe"
+   },
+   {
+    "source": "bbc-politics",
+    "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+    "rule": "duplicate",
+    "why": "same as one from bbc-politics"
+   },
+   {
+    "source": "npr-politics",
+    "title": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
+    "rule": "duplicate",
+    "why": "same as one from npr-national"
+   },
+   {
+    "source": "npr-politics",
+    "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+    "rule": "duplicate",
+    "why": "same as one from npr-national"
+   },
+   {
+    "source": "guardian-eu-politics",
+    "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
+    "rule": "duplicate",
+    "why": "same as one from guardian-europe"
+   },
+   {
+    "source": "nos-politiek",
+    "title": "Van Weel: bocht ingezet naar nieuwe, veiligere manier van Nieuwjaar vieren",
+    "rule": "duplicate",
+    "why": "same as one from nos"
+   },
+   {
+    "source": "guardian-science",
+    "title": "A moonshot, a remarkable cow and a real-life Spider-Man: the feel-good moments of 2026 – video",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "guardian-science",
+    "title": "What sets human consciousness apart from AI? - video",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-science",
+    "title": "Turbulent times for farming and environment - but what's ahead?",
+    "rule": "duplicate",
+    "why": "same as one from bbc-science"
+   },
+   {
+    "source": "bbc-science",
+    "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+    "rule": "duplicate",
+    "why": "same as one from bbc-india"
+   },
+   {
+    "source": "bbc-science",
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "rule": "duplicate",
+    "why": "same as one from bbc-us"
+   },
+   {
+    "source": "bbc-science",
+    "title": "Kashmir avalanches kill at least 72 people",
+    "rule": "duplicate",
+    "why": "same as one from bbc-india"
+   },
+   {
+    "source": "bbc-science",
+    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+    "rule": "duplicate",
+    "why": "same as one from bbc-india"
+   },
+   {
+    "source": "bbc-science",
+    "title": "Meteor shower to light up sky",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-science",
+    "title": "Meteor shower to light up sky",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-science",
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "rule": "duplicate",
+    "why": "same as one from bbc-us"
+   },
+   {
+    "source": "bbc-science",
+    "title": "BBC Inside Science",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-science",
+    "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-science",
+    "title": "BBC Inside Science",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-science",
+    "title": "'Fireball' meteor shower to end the year and start 2027",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-science",
+    "title": "Cushendun teenager joins project to save hometown coastline",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "bbc-science",
+    "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "phys-org",
+    "title": "Researchers find smaller soil aggregates hold more microbial biomass but less necromass carbon",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "phys-org",
+    "title": "Forming planet WISPIT 2b shows moderately eccentric orbit",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "phys-org",
+    "title": "'Hot-dust clock' reveals how quasar feedback shapes host galaxies",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "phys-org",
+    "title": "A nearly century-old museum skin confirms Kenya's legendary spotted marozi was a lion",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "phys-org",
+    "title": "Exhausted after 2026? Here's how to reset for 2027",
+    "rule": "source limit",
+    "why": "over 25 items"
+   },
+   {
+    "source": "newsround",
+    "title": "Watch Newsround - signed and subtitled",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "newsround",
+    "title": "Watch Newsround",
+    "rule": "video",
+    "why": "title: Watch Newsround"
+   },
+   {
+    "source": "newsround",
+    "title": "Watch Newsround",
+    "rule": "video",
+    "why": "title: Watch Newsround"
+   },
+   {
+    "source": "newsround",
+    "title": "Strange News: The weirdest stories of the week",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "newsround",
+    "title": "Your Planet: Environmental news from around the world",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "newsround",
+    "title": "Happy News: Stories to make you smile",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "nasa-iotd",
+    "title": "Artemis III SLS Short Stack Rolls Out",
+    "rule": "duplicate",
+    "why": "same as one from nasa"
+   },
+   {
+    "source": "aeon",
+    "title": "Gatorville",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "aeon",
+    "title": "Penny, here",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "aeon",
+    "title": "Lost and found",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "aeon",
+    "title": "The search for dark matter",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "aeon",
+    "title": "Plato’s ship of state",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "aeon",
+    "title": "Do forests feel?",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "aeon",
+    "title": "Ani",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "aeon",
+    "title": "The mystery of ‘Green Arabia’",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "aeon",
+    "title": "The roots weaver",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "nasa-earth",
+    "title": "2027 and Still Counting",
+    "rule": "duplicate",
+    "why": "same as one from nasa"
+   },
+   {
+    "source": "nasa-earth",
+    "title": "Counting Down to 2027: One",
+    "rule": "duplicate",
+    "why": "same as one from nasa"
+   },
+   {
+    "source": "social-eu-commission",
+    "title": "More 👉",
+    "rule": "uncertain social post",
+    "why": "boost or reply"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, WHIP IT TO A JELLY (1926) 🎙️ Blues singer Clara Smith delivers a playful, spirited…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, THE UGLY DUCKLING (1931) 🐣 Walt Disney's black-and-white Silly Symphony remixes Hans…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, BREEZING ALONG WITH THE BREEZE (1926) 🌬️ Golden Gate Orchestra brings a buoyant, upbeat…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, THE ADVENTURES OF MICKEY MOUSE (1931) 🐭 This early Disney storybook was the first…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, THE BIRTHDAY PARTY (1931) 🎂 The first week of January marks the 96th anniversary of this Mickey Mouse short!",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, SILLY SCANDALS (1931) 🎭 Betty Boop (still with dog ears) takes the stage in this…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, JACKASS BLUES (1926) 🎺🫏 🎶 King Oliver and His Dixie Syncopators deliver a lively…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, THE PUBLIC ENEMY (1931) 🍊🔫 🎬 James Cagney shot to stardom as Tom Powers, a small-time…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, BYE BYE, BLACKBIRD (1926) 🐦 🎙️ Gene Austin's recording helped make this enduring…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, DR.",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, BLACK BOTTOM STOMP (1926) 🎹 🎷 Jelly Roll Morton and His Red Hot Peppers brought New…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, MONKEY BUSINESS (1931) 🐒 😂 The Marx Brothers bring their anarchic comedy to the high…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, M (1931) 🔍 🎬 Fritz Lang's chilling thriller follows a city gripped by fear as police…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, HISTOIRE DE BABAR, LE PETIT ÉLÉPHANT (1931) 🐘 📚 Jean de Brunhoff introduced the world…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, CITY LIGHTS (1931) 🌹 🎬 Charlie Chaplin's beloved Little Tramp finds romance and…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, FRANKENSTEIN (1931) ⚡ Boris Karloff's towering performance as Frankenstein's monster…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, HEEBIE JEEBIES (1926) 🎺 🎷 Louis Armstrong and his Hot Five helped change the sound of…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, BONERS (1931) 🤓 ✏️ Before he became the legendary Dr.",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-internet-archive",
+    "title": "Welcome to the public domain, DRACULA (1931) 🧛 🦇 Bela Lugosi's unforgettable portrayal of Bram Stoker's legendary…",
+    "rule": "video",
+    "why": "video or audio attachment"
+   },
+   {
+    "source": "social-esa",
+    "title": "6 new satellites have joined Italy’s IRIDE constellation🌍 The Nimbus SAR satellites will provide high-resolution…",
+    "rule": "uncertain social post",
+    "why": "repost or reply"
+   }
+  ]
+ },
+ "kids": {
+  "counts": {
+   "kids word list": 7,
+   "video": 6,
+   "too old": 142,
+   "duplicate": 3
+  },
+  "items": [
+   {
+    "source": "nasa",
+    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "rule": "kids word list",
+    "why": "word: president"
+   },
+   {
+    "source": "newsround",
+    "title": "Watch Newsround - signed and subtitled",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "newsround",
+    "title": "Watch Newsround",
+    "rule": "video",
+    "why": "title: Watch Newsround"
+   },
+   {
+    "source": "newsround",
+    "title": "Watch Newsround",
+    "rule": "video",
+    "why": "title: Watch Newsround"
+   },
+   {
+    "source": "newsround",
+    "title": "Strange News: The weirdest stories of the week",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "newsround",
+    "title": "When should you get your first smartphone?",
+    "rule": "kids word list",
+    "why": "word: prime minister"
+   },
+   {
+    "source": "newsround",
+    "title": "Your Planet: Environmental news from around the world",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "newsround",
+    "title": "Happy News: Stories to make you smile",
+    "rule": "video",
+    "why": "link goes to a video"
+   },
+   {
+    "source": "nasa-iotd",
+    "title": "Artemis III SLS Short Stack Rolls Out",
+    "rule": "duplicate",
+    "why": "same as one from nasa"
+   },
+   {
+    "source": "gnn-animals",
+    "title": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+    "rule": "kids word list",
+    "why": "word: attack"
+   },
+   {
+    "source": "gnn-animals",
+    "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
+    "rule": "kids word list",
+    "why": "word: sexually"
+   },
+   {
+    "source": "gnn-animals",
+    "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
+    "rule": "kids word list",
+    "why": "word: congress"
+   },
+   {
+    "source": "gnn-animals",
+    "title": "Squirrel’s Sneak Attack on an Owl Wins 2026 Comedy Wildlife Photo Awards (LOOK)",
+    "rule": "kids word list",
+    "why": "word: attack"
+   },
+   {
+    "source": "gnn-animals",
+    "title": "Goodbye, Punch: The Orphaned Monkey Who Won the World’s Heart Leaves a Legacy of Kindness",
+    "rule": "kids word list",
+    "why": "word: died"
+   },
+   {
+    "source": "nasa-earth",
+    "title": "2027 and Still Counting",
+    "rule": "duplicate",
+    "why": "same as one from nasa"
+   },
+   {
+    "source": "nasa-earth",
+    "title": "Counting Down to 2027: One",
+    "rule": "duplicate",
+    "why": "same as one from nasa"
+   }
+  ]
+ }
+}
